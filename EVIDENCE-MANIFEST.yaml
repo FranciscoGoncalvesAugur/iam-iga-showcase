@@ -1,14 +1,148 @@
 schemaVersion: 2
 packageId: REP-IAM-001
-version: 0.1.0-rc.1
-candidateCommitBinding: O commit Git que contém este manifesto é registrado com o
-  hash do manifesto na revisão de controle.
+version: 0.2.0-rc.1
+candidateCommitBinding: O commit Git que contém este manifesto é registrado com o hash do manifesto na
+  revisão de controle.
 supersedes: []
 claims:
+- id: CLM-AUTHZ-101
+  statement: Documentei propriedades que o sistema deve preservar e associei a cada uma verificações planejadas
+    ou implementadas.
+- id: CLM-AUTHZ-102
+  statement: Implementei avaliação de acesso que bloqueia na ausência de autorização aplicável e distingue
+    recomendações de decisões executáveis.
+- id: CLM-AUTHZ-103
+  statement: Implementei um ponto de controle que só libera execução com uma decisão autorizativa e contexto
+    válido.
+- id: CLM-AUTHZ-104
+  statement: Implementei um fluxo que verifica identidade, decide o acesso e aplica a decisão antes da
+    operação protegida.
+- id: CLM-AUTHZ-105
+  statement: Modelei testes automatizados para credenciais válidas e inválidas e para mudanças nas chaves
+    de verificação.
+- id: CLM-AUTHZ-106
+  statement: Escrevi casos de teste para bloquear acessos indevidos e distinguir recomendações de permissões
+    efetivas.
+- id: CLM-AUTHZ-108
+  statement: Estruturei testes de autorização para decisões negativas e separação entre contextos organizacionais.
+- id: CLM-IGA-201
+  statement: Implementei validação para aceitar dados cadastrais e rejeitar campos que tentem atribuir
+    autoridade de acesso.
+- id: CLM-IGA-202
+  statement: Modelei testes para restrições de entrada e ordenação de versões cadastrais.
+- id: CLM-IGA-203
+  statement: Modelei um teste de integração para persistência, repetição de eventos e suspensão cadastral.
+- id: CLM-IGA-205
+  statement: Documentei resultados observados no laboratório durante trabalho de ciclo cadastral.
+- id: CLM-IGA-206
+  statement: Documentei o desenho de integração em que a origem cadastral fornece fatos de pessoal e a
+    autorização permanece sujeita a outro processo.
+- id: CLM-IGA-207
+  statement: Defini um esquema versionado para a troca de dados cadastrais.
+- id: CLM-IGA-208
+  statement: Documentei a distinção entre propor uma mudança cadastral e efetivar uma alteração de acesso.
 - id: CLM-IAM-SOD-PILOT-001
-  statement: Em cenário sintético, uma decisão aceita revisão por segundo ator elegível
-    e recusa autoaprovação ou revisão por ator inelegível.
+  statement: Em cenário sintético, uma decisão aceita revisão por segundo ator elegível e recusa autoaprovação
+    ou revisão por ator inelegível.
 evidence:
+- id: EVD-AUTHZ-101
+  claimId: CLM-AUTHZ-101
+  level: E1
+  scenario: DOCUMENTARY_REVIEW
+  status: LOCAL_VERIFIED
+  case: evidence/EVD-AUTHZ-101.md
+  result: evidence/EVD-AUTHZ-101.md
+- id: EVD-AUTHZ-102
+  claimId: CLM-AUTHZ-102
+  level: E1
+  scenario: DOCUMENTARY_REVIEW
+  status: LOCAL_VERIFIED
+  case: evidence/EVD-AUTHZ-102.md
+  result: evidence/EVD-AUTHZ-102.md
+- id: EVD-AUTHZ-103
+  claimId: CLM-AUTHZ-103
+  level: E1
+  scenario: DOCUMENTARY_REVIEW
+  status: LOCAL_VERIFIED
+  case: evidence/EVD-AUTHZ-103.md
+  result: evidence/EVD-AUTHZ-103.md
+- id: EVD-AUTHZ-104
+  claimId: CLM-AUTHZ-104
+  level: E1
+  scenario: DOCUMENTARY_REVIEW
+  status: LOCAL_VERIFIED
+  case: evidence/EVD-AUTHZ-104.md
+  result: evidence/EVD-AUTHZ-104.md
+- id: EVD-AUTHZ-105
+  claimId: CLM-AUTHZ-105
+  level: E1
+  scenario: DOCUMENTARY_REVIEW
+  status: LOCAL_VERIFIED
+  case: evidence/EVD-AUTHZ-105.md
+  result: evidence/EVD-AUTHZ-105.md
+- id: EVD-AUTHZ-106
+  claimId: CLM-AUTHZ-106
+  level: E1
+  scenario: DOCUMENTARY_REVIEW
+  status: LOCAL_VERIFIED
+  case: evidence/EVD-AUTHZ-106.md
+  result: evidence/EVD-AUTHZ-106.md
+- id: EVD-AUTHZ-108
+  claimId: CLM-AUTHZ-108
+  level: E1
+  scenario: DOCUMENTARY_REVIEW
+  status: LOCAL_VERIFIED
+  case: evidence/EVD-AUTHZ-108.md
+  result: evidence/EVD-AUTHZ-108.md
+- id: EVD-IGA-201
+  claimId: CLM-IGA-201
+  level: E1
+  scenario: DOCUMENTARY_REVIEW
+  status: LOCAL_VERIFIED
+  case: evidence/EVD-IGA-201.md
+  result: evidence/EVD-IGA-201.md
+- id: EVD-IGA-202
+  claimId: CLM-IGA-202
+  level: E1
+  scenario: DOCUMENTARY_REVIEW
+  status: LOCAL_VERIFIED
+  case: evidence/EVD-IGA-202.md
+  result: evidence/EVD-IGA-202.md
+- id: EVD-IGA-203
+  claimId: CLM-IGA-203
+  level: E1
+  scenario: DOCUMENTARY_REVIEW
+  status: LOCAL_VERIFIED
+  case: evidence/EVD-IGA-203.md
+  result: evidence/EVD-IGA-203.md
+- id: EVD-IGA-205
+  claimId: CLM-IGA-205
+  level: E1
+  scenario: DOCUMENTARY_REVIEW
+  status: LOCAL_VERIFIED
+  case: evidence/EVD-IGA-205.md
+  result: evidence/EVD-IGA-205.md
+- id: EVD-IGA-206
+  claimId: CLM-IGA-206
+  level: E1
+  scenario: DOCUMENTARY_REVIEW
+  status: LOCAL_VERIFIED
+  case: evidence/EVD-IGA-206.md
+  result: evidence/EVD-IGA-206.md
+- id: EVD-IGA-207
+  claimId: CLM-IGA-207
+  level: E1
+  scenario: DOCUMENTARY_REVIEW
+  status: LOCAL_VERIFIED
+  case: evidence/EVD-IGA-207.md
+  result: evidence/EVD-IGA-207.md
+- id: EVD-IGA-208
+  claimId: CLM-IGA-208
+  level: E1
+  scenario: DOCUMENTARY_REVIEW
+  status: LOCAL_VERIFIED
+  case: evidence/EVD-IGA-208.md
+  result: evidence/EVD-IGA-208.md
 - id: EVD-IAM-SOD-PILOT-001
   claimId: CLM-IAM-SOD-PILOT-001
   level: E2
@@ -18,9 +152,11 @@ evidence:
   result: verification/resultado.md
 artifacts:
 - path: README.md
-  sha256: 2ca9755306d6a7b3e10c78766fa93ef574d85d05143b21794b1bc12f1e16d091
+  sha256: c372bf99fc83951ad25bceab33223a250844abd9c4ebb61e2c24ec9246e22c28
 - path: DISCLOSURE.md
-  sha256: 7fb0093a7b6c5f3dfd64153bcdbc25e0745ab43882910cba77849011d8259c2a
+  sha256: 4e3a48603e86a37143eab4d40ab356b200124f0e3d2d475eb4311070c1ab9c94
+- path: EVIDENCE-INDEX.md
+  sha256: a295b4cb872349d895e24cb58d94d2bd537b5d68645f7739501fcda94afce436
 - path: cases/segregacao-de-funcoes.md
   sha256: 33f7e78dec572161f94e0a377d5b8f6e03fab83ddafd5ce9186e09e98891a323
 - path: demonstrations/approval.py
@@ -29,12 +165,40 @@ artifacts:
   sha256: 821f221d6260c3f8718f64b96e818bae9c9f54935d69a6233d3119c0fb454987
 - path: verification/resultado.md
   sha256: 6d6560a3ad3f408289a8b544d6bded06327aa3c23a66da2499f780fa4c677126
+- path: evidence/EVD-AUTHZ-101.md
+  sha256: 14faec33f73af3c112ce63cc471881125ab05f8664db07dcd330d813eef5e46e
+- path: evidence/EVD-AUTHZ-102.md
+  sha256: 160f7c4684f568d34fc4024a9fbffec21ce166ae49f5d6bc15af79f6235d2a6f
+- path: evidence/EVD-AUTHZ-103.md
+  sha256: 7b43c6f26b0768e3d6250736e5a7711172025e6bf431458f6c9e04952d267b3a
+- path: evidence/EVD-AUTHZ-104.md
+  sha256: 4f2f8e3f6caccdc2a9cb0096ac004989e2ce9a3f6ffe5b6066ecff7c2361d4c7
+- path: evidence/EVD-AUTHZ-105.md
+  sha256: fef19aeb4e4f9a9764b09fd45968356fe9a1fd1e4ae210f65e715dc49c1dbc9c
+- path: evidence/EVD-AUTHZ-106.md
+  sha256: 4f52c9b55a1a3b5e9688d4a8e6245a7f7110e9100dd835a229fd9efffa07dccb
+- path: evidence/EVD-AUTHZ-108.md
+  sha256: 7292b26a0176f6c5138892eb306ce3ef198acbc361949b49ac29990e33e3813c
+- path: evidence/EVD-IGA-201.md
+  sha256: 830acb821cfeebfd6f0cb88e66c89d48fa9a3a0c0b08f2ce00d4a234f58b3c36
+- path: evidence/EVD-IGA-202.md
+  sha256: 3b884f28e062b928a55b3fb7746002821941c49ce86b21cd0f50faa95d98cd24
+- path: evidence/EVD-IGA-203.md
+  sha256: 91e0aab64a4bf0216be3f1de918454812dd1e4b40eef68aa055e0b131c6d3ecb
+- path: evidence/EVD-IGA-205.md
+  sha256: f104cf87391fae43049dcddbb7b162a6a93fea40efaa4cc708814a0ff37002ab
+- path: evidence/EVD-IGA-206.md
+  sha256: fd5618c34b471b09a607b9afaeb1d231991ae9bc59c503ef5b11be79ae0cf01a
+- path: evidence/EVD-IGA-207.md
+  sha256: e74bc10865a0633904c54bd7a080d5038959ea1f6613e9c2374895a2438cc0e8
+- path: evidence/EVD-IGA-208.md
+  sha256: f8ed10a140362d2564bcff5a2ddcff6f8e106084b5a781477f0f909717da2211
 review:
   date: '2026-12-16'
   role: Curador de Evidências
-  scope: Verificação local do exemplo sintético
+  scope: Revisão local de 14 recortes E1 e uma demonstração sintética E2
 provenance:
   kind: INDEPENDENT_SYNTHETIC
-  reference: REP-IAM-001/0.1.0-rc.1
+  reference: REP-IAM-001/0.2.0-rc.1
 publicationStatus: NOT_AUTHORIZED
 externalVerification: NOT_PERFORMED
