@@ -1,0 +1,40 @@
+schemaVersion: 2
+packageId: REP-IAM-001
+version: 0.1.0-rc.1
+candidateCommitBinding: O commit Git que contém este manifesto é registrado com o
+  hash do manifesto na revisão de controle.
+supersedes: []
+claims:
+- id: CLM-IAM-SOD-PILOT-001
+  statement: Em cenário sintético, uma decisão aceita revisão por segundo ator elegível
+    e recusa autoaprovação ou revisão por ator inelegível.
+evidence:
+- id: EVD-IAM-SOD-PILOT-001
+  claimId: CLM-IAM-SOD-PILOT-001
+  level: E2
+  scenario: SYNTHETIC
+  status: LOCAL_VERIFIED
+  case: cases/segregacao-de-funcoes.md
+  result: verification/resultado.md
+artifacts:
+- path: README.md
+  sha256: 2ca9755306d6a7b3e10c78766fa93ef574d85d05143b21794b1bc12f1e16d091
+- path: DISCLOSURE.md
+  sha256: 7fb0093a7b6c5f3dfd64153bcdbc25e0745ab43882910cba77849011d8259c2a
+- path: cases/segregacao-de-funcoes.md
+  sha256: 33f7e78dec572161f94e0a377d5b8f6e03fab83ddafd5ce9186e09e98891a323
+- path: demonstrations/approval.py
+  sha256: c40022064a41061c1a6da983f3f14e39f257715d48a0845f0efe8bc272a25d78
+- path: demonstrations/test_approval.py
+  sha256: 821f221d6260c3f8718f64b96e818bae9c9f54935d69a6233d3119c0fb454987
+- path: verification/resultado.md
+  sha256: 6d6560a3ad3f408289a8b544d6bded06327aa3c23a66da2499f780fa4c677126
+review:
+  date: '2026-12-16'
+  role: Curador de Evidências
+  scope: Verificação local do exemplo sintético
+provenance:
+  kind: INDEPENDENT_SYNTHETIC
+  reference: REP-IAM-001/0.1.0-rc.1
+publicationStatus: NOT_AUTHORIZED
+externalVerification: NOT_PERFORMED
